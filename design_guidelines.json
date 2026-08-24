@@ -1,0 +1,584 @@
+{
+  "project_name": "The Paris Multicuisine Family Restaurant And Cafe - Rohtak",
+  "app_type": "restaurant_one_page_showcase_with_ordering_hybrid_fullstack",
+  "archetype": "LUXURY_BISTRO_AND_ROYAL_INDIAN_HEARTH",
+  "design_vision": "An award-winning Awwwards Site-of-the-Day level culinary portal blending Parisian bistronomy aesthetics (champagne gold, deep velvet midnight espresso, serif headlines, editorial numbered chapters) with the vibrant warmth of an authentic multicuisine family haven in Rohtak. Every interaction is kinetic, tactile, and immersive with masked line reveals, smooth Lenis momentum scrolling, interactive menu category switching, dynamic cart drawer with order simulation, table booking engine, food gallery spotlight frames, real-time reviews breakdown, and direct WhatsApp/Phone call connectivity.",
+  
+  "brand_identity": {
+    "name": "The Paris Multicuisine Family Restaurant And Cafe",
+    "short_name": "The Paris Cafe & Restaurant",
+    "location": "441/1, Ground Floor, Dev Colony, Rohtak, Haryana 124001",
+    "phone": "+91 99967 23666",
+    "phone_clean": "+919996723666",
+    "whatsapp": "+919996723666",
+    "ratings": {
+      "dining": 3.2,
+      "delivery": 3.9,
+      "total_reviews": 480,
+      "social_proof_label": "Beloved by 12,000+ Rohtak families & food connoisseurs"
+    },
+    "cuisines": [
+      "North Indian",
+      "Dum Biryani",
+      "Chinese & Pan-Asian",
+      "Coastal Seafood",
+      "Tandoori Kebabs",
+      "Handcrafted Pasta",
+      "Woodfired Crust Pizza",
+      "Artisanal Beverages & Cafe"
+    ],
+    "hours": {
+      "monday_friday": "11:00 AM – 11:30 PM",
+      "saturday_sunday": "11:00 AM – 12:00 Midnight"
+    }
+  },
+
+  "typography": {
+    "font_family_heading": "'Playfair Display', 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif",
+    "font_family_body": "'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_accent_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "google_fonts_cdn_import": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;600&display=swap",
+    "hierarchy": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight leading-[1.08]",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-serif font-bold tracking-tight leading-tight",
+      "h3_card_title": "text-xl sm:text-2xl font-serif font-semibold tracking-tight",
+      "h4_subheading": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-zinc-300 font-sans",
+      "body_muted": "text-sm leading-normal text-zinc-400 font-sans",
+      "caption_mono": "text-xs font-mono tracking-[0.2em] uppercase text-amber-400/90"
+    }
+  },
+
+  "color_palette": {
+    "mode": "dark_luxury_with_warm_amber",
+    "css_variables": {
+      "--background": "22 19% 7%",
+      "--foreground": "45 20% 95%",
+      "--card": "22 17% 10%",
+      "--card-foreground": "45 20% 95%",
+      "--popover": "22 17% 10%",
+      "--popover-foreground": "45 20% 95%",
+      "--primary": "38 92% 50%",
+      "--primary-foreground": "22 25% 6%",
+      "--secondary": "22 15% 15%",
+      "--secondary-foreground": "45 20% 90%",
+      "--muted": "22 12% 16%",
+      "--muted-foreground": "35 15% 65%",
+      "--accent": "38 85% 45%",
+      "--accent-foreground": "45 20% 98%",
+      "--destructive": "0 84% 60%",
+      "--destructive-foreground": "0 0% 98%",
+      "--border": "35 20% 18%",
+      "--input": "35 20% 18%",
+      "--ring": "38 92% 50%",
+      "--radius": "0.75rem"
+    },
+    "direct_colors": {
+      "bg_void": "#0e0c0a",
+      "bg_surface": "#171411",
+      "bg_surface_elevated": "#211d18",
+      "bg_card": "#1c1814",
+      "gold_primary": "#E5A93C",
+      "gold_light": "#FAD074",
+      "gold_dark": "#B0791D",
+      "amber_glow": "rgba(229, 169, 60, 0.15)",
+      "bistro_terracotta": "#C85A32",
+      "velvet_wine": "#5C1D24",
+      "french_sage": "#4A6B53",
+      "border_subtle": "rgba(229, 169, 60, 0.18)",
+      "border_active": "rgba(229, 169, 60, 0.55)",
+      "text_main": "#F8F5EE",
+      "text_muted": "#A89F91",
+      "veg_green": "#22C55E",
+      "nonveg_red": "#EF4444"
+    }
+  },
+
+  "layout_and_sections": [
+    {
+      "section_id": "navbar",
+      "component_name": "Navbar",
+      "type": "Crystal Glass Floating Header with z-50",
+      "description": "Sticky navigation with blurred backdrop, restaurant brand crest, live opening status badge ('Open Now until 11:30 PM'), links with hover underline kinetics, reservation quick trigger, and floating cart drawer pill with badge count.",
+      "test_ids": [
+        "navbar-container",
+        "navbar-brand-logo",
+        "navbar-link-menu",
+        "navbar-link-story",
+        "navbar-link-gallery",
+        "navbar-link-reviews",
+        "navbar-link-reserve",
+        "navbar-link-contact",
+        "navbar-reserve-cta-btn",
+        "navbar-cart-pill-btn",
+        "navbar-mobile-toggle-btn"
+      ]
+    },
+    {
+      "section_id": "hero",
+      "component_name": "KineticHero",
+      "type": "Awwwards Signature Masked Line Reveal + Interactive 3D Gold Particle Canvas",
+      "description": "Staggered line-by-line reveal text: 'Where Parisian Elegance Meets The Heart of Rohtak'. Floating badge: 'Multicuisine Family Bistro & Cafe'. Dual CTAs: 'Explore Grand Menu' (scrolls to menu) and 'Book a Table' (opens modal). Quick highlights bar: 'Tandoor • Biryani • Woodfired • Cafe', Star ratings badge (3.9★ delivery / 3.2★ dining with over 480+ local stories), and dynamic spice & golden dust canvas animation.",
+      "test_ids": [
+        "hero-section",
+        "hero-headline",
+        "hero-subtext",
+        "hero-explore-menu-btn",
+        "hero-book-table-btn",
+        "hero-call-quick-link",
+        "hero-ratings-pill"
+      ]
+    },
+    {
+      "section_id": "editorial_marquee",
+      "component_name": "EditorialMarquee",
+      "type": "Slow Cinematic Food Typography Ribbon",
+      "description": "Slow, elegant drift with warm bronze typography separating hero and manifesto: 'ROYAL AWADHI DUM BIRYANI • SICHUAN WOK DELICACIES • CHARRED TANDOORI KEBABS • HAND-TOSSED NAPOLI PIZZAS • ROHTAK FAMILY REUNIONS • ARTISANAL COFFEES • FRESH COASTAL CATCH • CHEF SPECIAL PASTAS'.",
+      "test_ids": [
+        "editorial-marquee-container"
+      ]
+    },
+    {
+      "section_id": "manifesto_chapters",
+      "component_name": "ManifestoChapters",
+      "type": "Numbered Editorial Chapters with Asymmetric Bento Storytelling",
+      "description": "Chapter 01: 'The Parisian Bistro Meets The Indian Hearth' — The story of creating Rohtak's premier gathering space for multicuisine dining. Chapter 02: 'Claypot Charcoal & Modern Wok Mastery' — Fresh hand-ground spices, live tandoor, artisanal sauces. Chapter 03: 'A Table for Every Generation' — Family booths, romantic cafe corners, private celebration tables.",
+      "test_ids": [
+        "manifesto-section",
+        "manifesto-chapter-01",
+        "manifesto-chapter-02",
+        "manifesto-chapter-03"
+      ]
+    },
+    {
+      "section_id": "interactive_menu",
+      "component_name": "MenuSection",
+      "type": "Full Menu Engine with Category Tabs, Search, Filter, Dish Customizer & Add to Cart",
+      "description": "Comprehensive multicuisine menu with category tabs (North Indian, Dum Biryani, Chinese & Pan-Asian, Tandoori Kebabs, Coastal Seafood, Handcrafted Pasta, Pizza, Beverages & Desserts). Supports veg/non-veg toggle, chef recommendation tags, spice level indicators (Mild, Medium, Spicy), dietary badges, image previews with spotlight hover, quantity stepper, and quick add-to-cart with toast confirmation.",
+      "test_ids": [
+        "menu-section",
+        "menu-search-input",
+        "menu-veg-filter-toggle",
+        "menu-category-tab-north-indian",
+        "menu-category-tab-biryani",
+        "menu-category-tab-chinese",
+        "menu-category-tab-kebab",
+        "menu-category-tab-seafood",
+        "menu-category-tab-pasta",
+        "menu-category-tab-pizza",
+        "menu-category-tab-beverages",
+        "menu-item-card",
+        "menu-item-add-btn",
+        "menu-item-qty-stepper",
+        "menu-item-spice-badge"
+      ]
+    },
+    {
+      "section_id": "cart_drawer",
+      "component_name": "CartDrawer",
+      "type": "Slide-out Cart & Checkout Simulation Flow",
+      "description": "Drawer displaying selected items, item quantities, dining preference (Dine-in Pre-order / Home Delivery / Express Takeaway), customer notes ('Less spicy', 'Extra raita'), delivery address input, coupon code engine ('PARISFIRST' for 15% off, 'FAMILYCELEBRATE' for ₹150 off), subtotal + tax + packaging calculation, and 'Place Order via WhatsApp / Online' with real receipt generation modal.",
+      "test_ids": [
+        "cart-drawer-sheet",
+        "cart-item-row",
+        "cart-item-remove-btn",
+        "cart-delivery-type-selector",
+        "cart-customer-name-input",
+        "cart-customer-phone-input",
+        "cart-customer-address-input",
+        "cart-coupon-input",
+        "cart-apply-coupon-btn",
+        "cart-subtotal-price",
+        "cart-discount-price",
+        "cart-final-total-price",
+        "cart-checkout-whatsapp-btn",
+        "cart-checkout-direct-btn",
+        "cart-close-btn"
+      ]
+    },
+    {
+      "section_id": "table_reservation",
+      "component_name": "ReservationSection",
+      "type": "Interactive Table Booking Engine & Occasion Selector",
+      "description": "Book a family table or private cafe booth. Features Date selector, Time slot chips (Lunch / High Tea / Dinner / Candlelight), Guest count counter (1 to 20+ guests), Seating preference (Family Dining Room, Cafe Lounge, Rooftop/Cozy Corner), Special occasion tags (Birthday, Anniversary, Family Get-Together, Business Lunch), Instant booking submission with confirmation receipt and WhatsApp reminder option.",
+      "test_ids": [
+        "reservation-section",
+        "reservation-date-picker",
+        "reservation-time-slot-btn",
+        "reservation-guests-stepper",
+        "reservation-seating-select",
+        "reservation-occasion-select",
+        "reservation-name-input",
+        "reservation-phone-input",
+        "reservation-special-requests-input",
+        "reservation-submit-btn",
+        "reservation-confirmation-modal"
+      ]
+    },
+    {
+      "section_id": "food_gallery",
+      "component_name": "GallerySection",
+      "type": "Spotlight Clipped Frames Food & Atmosphere Gallery",
+      "description": "A curated grid of culinary art and cozy family restaurant interiors. Features interactive spotlight filters (All, Signature Biryanis, Tandoori & Kebabs, Continental & Cafe, Restaurant Vibes), click-to-zoom lightbox with dish descriptions, and magnetic hover tilt.",
+      "test_ids": [
+        "gallery-section",
+        "gallery-filter-btn",
+        "gallery-image-card",
+        "gallery-lightbox-modal",
+        "gallery-lightbox-close-btn"
+      ]
+    },
+    {
+      "section_id": "reviews_and_ratings",
+      "component_name": "ReviewsSection",
+      "type": "Authentic Social Proof & Dynamic Testimonial Grid with Review Submission",
+      "description": "Highlighting Rohtak local favorites: 3.9 delivery score and 3.2 dining score with transparent verified feedback tags, sentiment breakdown ('Best Handi Biryani in Dev Colony', 'Crispy Tandoori Kebabs & Warm Hospitality', 'Cozy Cafe for Evening Hangouts'), filter by dining vs delivery, and an interactive 'Leave a Review' modal that lets guests post feedback and rate their dish.",
+      "test_ids": [
+        "reviews-section",
+        "reviews-rating-summary-card",
+        "reviews-filter-tabs",
+        "reviews-testimonial-card",
+        "reviews-leave-review-btn",
+        "reviews-modal-form",
+        "reviews-modal-stars-rating",
+        "reviews-modal-submit-btn"
+      ]
+    },
+    {
+      "section_id": "contact_and_location",
+      "component_name": "ContactAndLocationSection",
+      "type": "Interactive Location Hub, Timings & Enquiry Storage",
+      "description": "Full address details (441/1, Ground Floor, Dev Colony, Rohtak), Interactive Google Maps embed simulation with 'Get Directions' link, direct one-tap call (+91 99967 23666), WhatsApp chat link, opening hours breakdown, and an interactive Catering & Party Enquiry form that saves submissions to local state with success modal.",
+      "test_ids": [
+        "contact-section",
+        "contact-address-card",
+        "contact-phone-call-btn",
+        "contact-whatsapp-btn",
+        "contact-directions-btn",
+        "contact-enquiry-name-input",
+        "contact-enquiry-email-input",
+        "contact-enquiry-phone-input",
+        "contact-enquiry-message-input",
+        "contact-enquiry-submit-btn"
+      ]
+    },
+    {
+      "section_id": "footer",
+      "component_name": "Footer",
+      "type": "Editorial Luxury Footer with Massive Paris Typography",
+      "description": "Deep bistro dark background, large 'THE PARIS' stylized wordmark, cuisine navigation links, copyright, developer credit, back-to-top smooth scroll trigger, and hygiene & quality commitment badge.",
+      "test_ids": [
+        "footer-container",
+        "footer-brand-wordmark",
+        "footer-back-to-top-btn"
+      ]
+    },
+    {
+      "section_id": "floating_dock",
+      "component_name": "FloatingActionDock",
+      "type": "Sticky Mobile & Desktop Action Dock",
+      "description": "Quick access floating dock pinned at bottom right: Direct Phone Call (+91 99967 23666), WhatsApp Ordering button, and Quick Reserve button with ripple pulse effect.",
+      "test_ids": [
+        "floating-dock-container",
+        "floating-call-btn",
+        "floating-whatsapp-btn",
+        "floating-reserve-trigger"
+      ]
+    }
+  ],
+
+  "image_urls": {
+    "hero_and_ambiance": [
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjByZXN0YXVyYW50JTIwZGluaW5nJTIwZm9vZHxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "hero_background_and_manifesto",
+        "description": "Exquisite gourmet dining plate with candlelit ambiance, perfect for fine dining atmosphere"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33144658/pexels-photo-33144658.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "ambiance_and_family_dining",
+        "description": "Elegantly set outdoor and indoor family restaurant dining table with glasses and multicuisine dishes"
+      },
+      {
+        "url": "https://images.pexels.com/photos/37731514/pexels-photo-37731514.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "exterior_and_cafe_night",
+        "description": "Warm inviting restaurant facade at night with cozy warm lights and charming bistro entrance"
+      }
+    ],
+    "biryani_and_indian": [
+      {
+        "url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_biryani_hero",
+        "description": "Royal Hyderabadi / Awadhi Dum Biryani garnished with saffron rice, caramelized onions, and tender meat"
+      },
+      {
+        "url": "https://images.pexels.com/photos/20642812/pexels-photo-20642812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "menu_biryani_chicken",
+        "description": "Aromatic chicken dum biryani served with spicy masala, boiled egg, and tandoori accents"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1691171047462-66025ecd5efc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_biryani_paneer_handi",
+        "description": "Rich Royal Paneer Tikka Dum Biryani in sizzling black skillet pan with fresh herbs"
+      },
+      {
+        "url": "https://images.pexels.com/photos/17050759/pexels-photo-17050759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "menu_north_indian_feast",
+        "description": "North Indian royal multicuisine spread featuring rich curries, gravies, kebabs, and accompaniments"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1736680056325-ba2ade6250a3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_kebab_platter",
+        "description": "Spiced tandoori kebabs garnished with fresh onion rings, sliced tomatoes, and coriander"
+      }
+    ],
+    "continental_pizza_pasta_cafe": [
+      {
+        "url": "https://images.unsplash.com/photo-1571757392712-7c1052de7ce5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMHBpenphJTIwY2FmZSUyMGRyaW5rcyUyMGdvdXJtZXR8ZW58MHx8fHwxNzg3NTUyNDk4fDA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_pizza_woodfired",
+        "description": "Artisanal woodfired pizza with molten mozzarella, bell peppers, fresh herbs and crispy crust"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1672636401339-88d7b84cb1df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwzfHxwYXN0YSUyMHBpenphJTIwY2FmZSUyMGRyaW5rcyUyMGdvdXJtZXR8ZW58MHx8fHwxNzg3NTUyNDk4fDA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_pizza_pepperoni_and_margherita",
+        "description": "Fresh handcrafted gourmet pizzas on rustic wooden bistro table with wine glass"
+      },
+      {
+        "url": "https://images.pexels.com/photos/14333979/pexels-photo-14333979.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "menu_pasta_and_smoothie",
+        "description": "Creamy basil pesto & Alfredo pasta served with artisanal berry smoothie and gourmet side pizza"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4553374/pexels-photo-4553374.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "menu_seafood_gourmet",
+        "description": "Coastal spiced seafood and fresh lobster served with herbs and fine dining accompaniment"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjByZXN0YXVyYW50JTIwZGluaW5nJTIwZm9vZHxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "menu_seafood_salmon",
+        "description": "Pan-seared coastal fish fillet with fresh salsa reduction and roasted greens"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1621873495868-6c5774cf6012?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZXN0YXVyYW50JTIwZGluaW5nJTIwZm9vZHxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "cafe_beverages_dessert",
+        "description": "Freshly brewed artisanal cafe cappuccino with delicate sponge cake and Parisian cafe vibe"
+      }
+    ]
+  },
+
+  "motion_and_animation_spec": {
+    "smooth_scroll": "Lenis smooth scrolling instance initialized on root container for weighted, continuous momentum feel",
+    "framer_motion_rules": {
+      "stagger_children": 0.08,
+      "fade_up_transition": {
+        "duration": 0.7,
+        "ease": [0.22, 1, 0.36, 1]
+      },
+      "hero_line_reveal": {
+        "initial": { "y": "110%", "opacity": 0 },
+        "animate": { "y": "0%", "opacity": 1 },
+        "transition": { "duration": 0.9, "ease": [0.16, 1, 0.3, 1] }
+      },
+      "card_hover_scale": {
+        "scale": 1.02,
+        "transition": { "duration": 0.25, "ease": "easeOut" }
+      }
+    },
+    "canvas_hero_effect": "A lightweight HTML5 Canvas rendering glowing amber golden dust motes that react subtly to mouse hover coordinates",
+    "editorial_ribbon_speed": "Continuous slow CSS linear marquee animation with paused state on hover"
+  },
+
+  "sample_menu_database": [
+    {
+      "id": "biryani-01",
+      "name": "Paris Royal Dum Biryani (Chicken/Mutton)",
+      "category": "Biryani",
+      "price": 380,
+      "original_price": 440,
+      "type": "non-veg",
+      "spice_level": "Medium",
+      "badge": "Chef Special",
+      "rating": 4.8,
+      "reviews_count": 164,
+      "description": "Slow-cooked in sealed clay handi over fragrant charcoal embers with saffron aged basmati, whole spices, and tender marinated cuts. Served with Burani raita & Salan.",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "biryani-02",
+      "name": "Shahi Paneer Tikka Dum Biryani",
+      "category": "Biryani",
+      "price": 320,
+      "original_price": 360,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Bestseller",
+      "rating": 4.7,
+      "reviews_count": 112,
+      "description": "Tandoor-charred cottage cheese cubes layered with caramelized shallots, mint, rose water, and long-grain royal rice.",
+      "image": "https://images.unsplash.com/photo-1691171047462-66025ecd5efc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "north-01",
+      "name": "Dal Makhani Grand Paris",
+      "category": "North Indian",
+      "price": 290,
+      "original_price": 340,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Family Favorite",
+      "rating": 4.9,
+      "reviews_count": 210,
+      "description": "Black lentils simmered overnight for 16 hours with cream, churned butter, and vine-ripened plum tomatoes.",
+      "image": "https://images.pexels.com/photos/17050759/pexels-photo-17050759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "id": "north-02",
+      "name": "Murgh Butter Masala Velvet",
+      "category": "North Indian",
+      "price": 390,
+      "original_price": 450,
+      "type": "non-veg",
+      "spice_level": "Medium",
+      "badge": "Signature",
+      "rating": 4.8,
+      "reviews_count": 188,
+      "description": "Tandoori chicken pulled and braised in a silky cashew-tomato gravy laced with kasuri methi and honey gloss.",
+      "image": "https://images.pexels.com/photos/20642812/pexels-photo-20642812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "id": "kebab-01",
+      "name": "Dahi Ke Kebab & Bhatti Paneer",
+      "category": "Kebab",
+      "price": 280,
+      "original_price": 320,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Must Try",
+      "rating": 4.6,
+      "reviews_count": 94,
+      "description": "Melt-in-mouth spiced hung curd patties coated in panko crust, served alongside mint-coriander emulsion.",
+      "image": "https://images.unsplash.com/photo-1736680056325-ba2ade6250a3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "kebab-02",
+      "name": "Bhatti Murgh Tikka Angara",
+      "category": "Kebab",
+      "price": 360,
+      "original_price": 410,
+      "type": "non-veg",
+      "spice_level": "Spicy",
+      "badge": "Tandoor Special",
+      "rating": 4.8,
+      "reviews_count": 140,
+      "description": "Boneless chicken morsels steeped in crushed mustard, charred degi mirch, and Himalayan rock salt.",
+      "image": "https://images.unsplash.com/photo-1728745118618-941ec839208f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBiaXJ5YW5pJTIwa2ViYWIlMjB0YW5kb29yaXxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "pizza-01",
+      "name": "Rohtak Truffle & Farmhouse Woodfired Pizza",
+      "category": "Pizza",
+      "price": 399,
+      "original_price": 479,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Woodfired 12\"",
+      "rating": 4.7,
+      "reviews_count": 86,
+      "description": "San Marzano marinara, fior di latte, roasted bell peppers, sweet corn, button mushrooms, and white truffle oil drizzle.",
+      "image": "https://images.unsplash.com/photo-1571757392712-7c1052de7ce5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMHBpenphJTIwY2FmZSUyMGRyaW5rcyUyMGdvdXJtZXR8ZW58MHx8fHwxNzg3NTUyNDk4fDA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "pizza-02",
+      "name": "Parisian Spiced BBQ Chicken Pizza",
+      "category": "Pizza",
+      "price": 449,
+      "original_price": 520,
+      "type": "non-veg",
+      "spice_level": "Medium",
+      "badge": "Chef Recommended",
+      "rating": 4.8,
+      "reviews_count": 105,
+      "description": "Smoky pulled chicken, red onions, jalapeños, aged cheddar blend, and artisanal barbecue swirl on sourdough base.",
+      "image": "https://images.unsplash.com/photo-1672636401339-88d7b84cb1df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwzfHxwYXN0YSUyMHBpenphJTIwY2FmZSUyMGRyaW5rcyUyMGdvdXJtZXR8ZW58MHx8fHwxNzg3NTUyNDk4fDA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "pasta-01",
+      "name": "Fettuccine Creamy Wild Mushroom & Pesto",
+      "category": "Pasta",
+      "price": 340,
+      "original_price": 390,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Handmade",
+      "rating": 4.6,
+      "reviews_count": 78,
+      "description": "Artisanal ribbon fettuccine tossed in house-ground Genovese basil pesto, toasted pine nuts, and parmesan shards.",
+      "image": "https://images.pexels.com/photos/14333979/pexels-photo-14333979.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "id": "seafood-01",
+      "name": "Pan-Seared Coastal Fish Tikka & Lobster Masala",
+      "category": "Seafood",
+      "price": 540,
+      "original_price": 620,
+      "type": "non-veg",
+      "spice_level": "Medium",
+      "badge": "Catch of the Day",
+      "rating": 4.9,
+      "reviews_count": 62,
+      "description": "Fresh river & coastal cuts marinated in kokum, crushed yellow mustard, and griddled over cast iron with lime butter.",
+      "image": "https://images.pexels.com/photos/4553374/pexels-photo-4553374.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "id": "chinese-01",
+      "name": "Sichuan Chilli Garlic Crispy Lotus & Chicken",
+      "category": "Chinese",
+      "price": 310,
+      "original_price": 360,
+      "type": "non-veg",
+      "spice_level": "Spicy",
+      "badge": "Wok Master",
+      "rating": 4.7,
+      "reviews_count": 130,
+      "description": "High-flame wok-tossed crispy protein and lotus stem with scallions, roasted Sichuan peppercorns, and dark soy.",
+      "image": "https://images.unsplash.com/photo-1565895405140-6b9830a88c19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjByZXN0YXVyYW50JTIwZGluaW5nJTIwZm9vZHxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "id": "cafe-01",
+      "name": "Parisian Hazelnut Cortado & Tiramisu Cup",
+      "category": "Beverages",
+      "price": 220,
+      "original_price": 260,
+      "type": "veg",
+      "spice_level": "Mild",
+      "badge": "Cafe Special",
+      "rating": 4.9,
+      "reviews_count": 154,
+      "description": "Double espresso shot layered with velvety microfoam, roasted hazelnut essence, paired with cocoa dusted mascarpone cream.",
+      "image": "https://images.unsplash.com/photo-1621873495868-6c5774cf6012?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZXN0YXVyYW50JTIwZGluaW5nJTIwZm9vZHxlbnwwfHx8fDE3ODc1NTI0OTh8MA&ixlib=rb-4.1.0&q=85"
+    }
+  ],
+
+  "instructions_to_main_agent": [
+    "1. IMPLEMENT COMPLETE ALL-IN-ONE SINGLE PAGE SHOWCASE with ultra-smooth Lenis scroll momentum, luxury dark bistro theme with warm amber/gold accents.",
+    "2. MANDATORY ON-LOAD SIGNATURE MOMENT: Kinetic Hero with masked line-by-line reveal animation using Framer Motion and an HTML5 golden dust canvas that tracks cursor motion.",
+    "3. NUMBERED MANIFESTO CHAPTERS (Chapter 01, Chapter 02, Chapter 03) showcasing the fusion of Parisian bistro aesthetic with Rohtak's multicuisine family warmth.",
+    "4. ONE SLOW EDITORIAL MARQUEE: Elegant serif ribbon drifting across the screen with food taxonomy.",
+    "5. COMPREHENSIVE INTERACTIVE MENU ENGINE: Category tabs (North Indian, Biryani, Chinese, Seafood, Kebab, Pasta, Pizza, Beverages), Veg/Non-Veg filter, instant search input, dish spice indicators, price discounts, and instant 'Add to Cart' with quantity steppers.",
+    "6. SLIDE-OUT CART DRAWER & ORDER ENGINE: Cart side sheet with itemized list, dining mode selector (Home Delivery / Dine-in Pre-order / Express Takeaway), customer contact form, discount coupons (PARISFIRST, FAMILYCELEBRATE), real price recalculations, and one-tap 'Order via WhatsApp (+919996723666)' or 'Direct Order' with popup receipt modal.",
+    "7. TABLE RESERVATION SYSTEM: Date picker, interactive time slot chips (Lunch, Evening Cafe, Dinner, Candlelight), guest count selector (1-20+), seating zone choice, occasion selector (Anniversary, Birthday, Family Party), and confirmed booking modal with WhatsApp reminder dispatch.",
+    "8. FOOD & AMBIANCE GALLERY: Spotlight clipped frames with category filters, hover tilt kinetics, and full-screen image lightbox modal.",
+    "9. REVIEWS & RATINGS HUB: Transparent breakdown of 3.2 dining / 3.9 delivery scores, customer sentiment filters, verified reviewer quotes, and an interactive 'Leave a Review' modal with star rating picker.",
+    "10. CONTACT, MAPS & ENQUIRY: Ground Floor Dev Colony Rohtak location details, simulated interactive map card with direction triggers, phone call (+91 99967 23666) buttons, and party/catering enquiry submission with local state persistence.",
+    "11. FLOATING ACTION DOCK: Quick Call, WhatsApp order, and Book Table action pill pinned at the bottom-right with subtle pulse glow.",
+    "12. ACCESSIBILITY & DATA-TESTID: Ensure EVERY interactive element has a unique kebab-case data-testid attribute for reliable automated testing."
+  ],
+
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Never use generic centered layouts or flat default buttons. Maintain the high-end dark bistro & champagne gold visual aesthetic.",
+    "Ensure high contrast on all text elements over dark backgrounds (minimum 4.5:1 ratio).",
+    "Never leave transparent backgrounds on sticky headers, modals, or dropdown menus — always apply glassmorphism or rich semi-solid backdrops.",
+    "Use sonner for instant, delightful toast alerts upon adding items to cart, copying phone numbers, booking reservations, or placing orders.",
+    "Every photo must use the curated high-definition URLs provided in this file, never use placeholder links."
+  ]
+}
